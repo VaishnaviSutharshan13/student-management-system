@@ -1,4 +1,4 @@
-# CourseWeb
+# Student Management System
 
 CourseWeb is a full-stack student registration, verification, QR, and results portal.
 
@@ -14,12 +14,6 @@ CourseWeb is a full-stack student registration, verification, QR, and results po
 
 - `apps/web` - Next.js frontend
 - `apps/api` - NestJS API
-
-## Run Locally
-
-1. Copy `.env.example` to `.env` and fill in values.
-2. Install dependencies with `npm install`.
-3. Start both apps with `npm run dev`.
 
 ## Core Features
 
